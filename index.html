@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="<meta name="description" content="Reliable Sydney building maintenance &amp; home repairs: TV mounting, plasterboard patching, door hanging, locks, blinds &amp; painting. Contact Henry for a quote.">">
+  <meta name="description" content="Reliable Sydney building maintenance &amp; home repairs: TV mounting, plasterboard patching, door hanging, locks, blinds &amp; painting. Contact Henry for a quote.">
   <meta name="theme-color" content="#082952">
 
-<meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="HC-Building-Maintenance-and-Renovation-Logo.jpeg">
   <meta name="twitter:title" content="HC Building Maintenance and Renovation | Sydney" />
   <meta name="twitter:description" content="Reliable Sydney building maintenance &amp; home repairs: TV mounting, plasterboard patching, door hanging, locks, blinds &amp; painting. Contact Henry for a quote." />
@@ -15,12 +15,12 @@
   <meta property="og:title" content="HC Building Maintenance and Renovation | Sydney" />
   <meta property="og:description" content="Reliable Sydney building maintenance &amp; home repairs: TV mounting, plasterboard patching, door hanging, locks, blinds &amp; painting. Contact Henry for a quote." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://hcworks.com.tw/" />
+  <meta property="og:url" content="https://hcworks.com.au/" />
 
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-<link rel="manifest" href="/site.webmanifest">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
   <title>HC Building Maintenance and Renovation | Sydney</title>
   <style>
     :root{
@@ -66,7 +66,7 @@
     .secondary{border:1px solid #c6d3e2;background:var(--white);color:var(--navy)}
     .secondary:hover{border-color:var(--navy)}
 
-.heroCard{background:var(--navy);color:var(--white);border-radius:28px;padding:30px;min-height:420px;position:relative;overflow:hidden;box-shadow:0 24px 60px rgba(8,41,82,.18);display:flex;flex-direction:column;justify-content:space-between;gap:22px}
+    .heroCard{background:var(--navy);color:var(--white);border-radius:28px;padding:30px;min-height:420px;position:relative;overflow:hidden;box-shadow:0 24px 60px rgba(8,41,82,.18);display:flex;flex-direction:column;justify-content:space-between;gap:22px}
     .logoFrame{position:relative;z-index:1;background:var(--white);border-radius:20px;padding:18px 22px;display:flex;align-items:center;justify-content:center;width:100%;box-shadow:0 12px 28px rgba(0,0,0,.22)}
     .logoFrame img{display:block;width:100%;max-width:340px;height:auto;max-height:175px;object-fit:contain}
     .heroCardContent{position:relative;z-index:1}
@@ -117,6 +117,9 @@
     .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
     .footBrand{display:flex;align-items:center;gap:10px}
     .footBrand img{height:30px;width:auto;background:var(--white);padding:3px 6px;border-radius:5px;object-fit:contain}
+    .footMeta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+    .footCredit a{color:#ffb466;text-decoration:underline;text-underline-offset:3px;font-weight:700}
+    .footCredit a:hover{color:var(--white)}
 
     @media(max-width:900px){.services{grid-template-columns:1fr 1fr}}
     @media(max-width:760px){
@@ -175,7 +178,7 @@
           <a class="btn secondary" href="#services" data-i18n="viewServices">Explore services</a>
         </div>
       </div>
-<div class="heroCard">
+      <div class="heroCard">
         <div class="logoFrame">
           <img src="HC-Building-Maintenance-and-Renovation-Logo.jpeg" alt="HC Building Maintenance and Renovation">
         </div>
@@ -268,7 +271,7 @@
           <p data-i18n="areasIntro">Based in Sydney. Service area to be confirmed depending on job size and travel.</p>
           <div class="areas">
             <span class="area" data-i18n="area1">Inner West</span>
-            <span class="area" data-i18n="area2">City &amp; surrounds</span>
+            <span class="area" data-i18n="area2">Sydney CBD &amp; surrounds</span>
             <span class="area" data-i18n="area3">Eastern Suburbs</span>
             <span class="area" data-i18n="area4">Lower North Shore</span>
             <span class="area" data-i18n="area5">Other areas by request</span>
@@ -298,6 +301,7 @@
           <div class="contactLine"><small data-i18n="phoneLabel">Phone</small><a href="tel:0401466522">0401 466 522</a></div>
           <div class="contactLine"><small>Email</small><a href="mailto:henry@hcworks.com.au">henry@hcworks.com.au</a></div>
           <div class="contactLine"><small data-i18n="locationLabel">Location</small><strong data-i18n="locationText">Sydney, New South Wales, Australia</strong></div>
+        </div>
       </div>
     </div>
   </section>
@@ -305,11 +309,14 @@
 
 <footer>
   <div class="wrap foot">
-<div class="footBrand">
+    <div class="footBrand">
       <img src="HC-Building-Maintenance-and-Renovation-Logo.png" alt="HC Building Maintenance and Renovation">
       <span>© <span id="year"></span> HC Building Maintenance and Renovation</span>
     </div>
-    <span data-i18n="footer">Reliable building maintenance &amp; home help · Sydney, Australia</span>
+    <div class="footMeta">
+      <span data-i18n="footer">Reliable building maintenance &amp; home help · Sydney, Australia</span>
+      <span class="footCredit" data-i18n="managedBy">This site is managed by <a href="https://fredmeng.com" target="_blank" rel="noopener noreferrer">FM</a></span>
+    </div>
   </div>
 </footer>
 
@@ -323,7 +330,7 @@ const translations = {
     cardTitle:"A helping hand around your home.",cardText:"Thoughtful, tidy and dependable building maintenance and home repairs.",
     servicesKicker:"What I can help with",servicesTitle:"Practical building maintenance & home services.",
     servicesIntro:"From repairs and installations to wall patching and door work, send a message or photo to check availability.",
-    s1t:"General building maintenance",s1p:"Everyday household upkeep, minor property fixes, adjustments and preventative maintenance.",
+    s1t:"General building maintenance",s1p:"Everyday household upkeep, minor structural/property fixes, adjustments and preventative maintenance.",
     s2t:"TV wall mount, artwork & wall mounting",s2p:"TVs, artwork, mirrors, dryers, clotheslines and shelves—subject to wall type and load rating.",
     s3t:"Fly screen install & repair",s3p:"Mesh replacement, frame repairs and new fly screen installations for windows and doors.",
     s4t:"Door hanging",s4p:"Fitting, hanging, trimming and aligning interior and exterior doors for smooth operation.",
@@ -341,9 +348,8 @@ const translations = {
     contactKicker:"Let's get it sorted",contactTitle:"Tell me what needs fixing.",
     contactIntro:"Send a message with a short description, your suburb and (if helpful) a photo. I’ll get back to you to discuss the job, timing and quote.",
     emailCta:"Email me",phoneLabel:"Phone / WhatsApp",locationLabel:"Location",locationText:"Sydney, New South Wales, Australia",
-    responseLabel:"Response",responseText:"Usually within 1 business day",
-    disclaimer:"Please note: licensed electrical, plumbing, gas and other regulated work will be referred to appropriately licensed tradespeople where required.",
-    footer:"Reliable building maintenance & home help · Sydney, Australia"
+    footer:"Reliable building maintenance & home help · Sydney, Australia",
+    managedBy:'This site is managed by <a href="https://fredmeng.com" target="_blank" rel="noopener noreferrer">FM</a>'
   },
   "zh-TW":{
     navServices:"服務項目",navHours:"服務時間與區域",navContact:"聯絡方式",
@@ -367,18 +373,17 @@ const translations = {
     hoursTitle:"服務時間",weekday:"星期一至星期五",saturday:"星期六",sunday:"星期日及公眾假期",byAppointment:"需預約",closed:"休息",booking:"預約方式",bookingText:"請事先預約",
     areasTitle:"雪梨服務區域",areasIntro:"以雪梨為服務據點，實際服務區域依工作內容及交通距離確認。",
     area1:"內西區",area2:"雪梨市中心及周邊",area3:"東區",area4:"北岸南段",area5:"其他區域歡迎詢問",
-    languageTitle:"用熟悉的語言，輕鬆溝通。",languageText:"可使用英文及中文（普通話）溝通。",
+    languageTitle:"用熟悉的語言，輕鬆溝通。",languageText:"可使用英文及中文溝通。",
     contactKicker:"歡迎聯絡",contactTitle:"告訴我您需要處理什麼。",
     contactIntro:"請簡單描述工作內容、所在 suburb（區域），也可附上照片。我會回覆您，進一步確認工作細節、時間及報價。",
     emailCta:"寄送電子郵件",phoneLabel:"電話",locationLabel:"服務地點",locationText:"澳洲 · 新南威爾斯州 · 雪梨",
-    responseLabel:"回覆時間",responseText:"通常於一個工作天內回覆",
-    disclaimer:"提醒：依法須由持牌技師執行的電力、水管、瓦斯及其他管制工程，將轉介給具備相關執照的專業人員。",
-    footer:"可靠的建築維護與居家幫手 · 澳洲雪梨"
+    footer:"可靠的建築維護與居家幫手 · 澳洲雪梨",
+    managedBy:'本網站由 <a href="https://fredmeng.com" target="_blank" rel="noopener noreferrer">FM</a> 管理'
   },
   "zh-CN":{
     navServices:"服务项目",navHours:"服务时间与区域",navContact:"联系方式",
     eyebrow:"HC 建筑维护与翻修",heroTitle:"居家大小事，<br>放心交给我。",
-    heroText:"提供悉尼本地建筑维护、壁挂安装、修缮与翻修协助。可使用英语及中文沟通。",
+    heroText:"提供悉尼本地建筑维护、壁挂安装、修缮与翻修协助。可使用英语及普通话沟通。",
     cta:"立即联系",viewServices:"查看服务项目",
     cardTitle:"让居家大小事变得更简单。",cardText:"细心、整洁、可靠的建筑维护与日常修缮服务。",
     servicesKicker:"服务项目",servicesTitle:"完整建筑维护与居家修缮项目。",
@@ -397,13 +402,12 @@ const translations = {
     hoursTitle:"服务时间",weekday:"星期一至星期五",saturday:"星期六",sunday:"星期日及公众假期",byAppointment:"需预约",closed:"休息",booking:"预约方式",bookingText:"请提前预约",
     areasTitle:"悉尼服务区域",areasIntro:"以悉尼为服务据点，实际服务区域根据工作内容及交通距离确认。",
     area1:"内西区",area2:"悉尼市中心及周边",area3:"东区",area4:"北岸南段",area5:"其他区域欢迎咨询",
-    languageTitle:"用熟悉的语言，轻松沟通。",languageText:"可使用英语及中文（普通话）沟通。",
+    languageTitle:"用熟悉的语言，轻松沟通。",languageText:"可使用英语及普通话沟通。",
     contactKicker:"欢迎联系",contactTitle:"告诉我您需要处理什么。",
     contactIntro:"请简单描述工作内容、所在 suburb（区域），也可以附上照片。我会回复您，进一步确认工作细节、时间及报价。",
     emailCta:"发送电子邮件",phoneLabel:"电话",locationLabel:"服务地点",locationText:"澳大利亚 · 新南威尔士州 · 悉尼",
-    responseLabel:"回复时间",responseText:"通常在一个工作日内回复",
-    disclaimer:"提醒：依法须由持牌技师执行的电力、水管、燃气及其他管制工程，将转介给具备相关执照的专业人员。",
-    footer:"可靠的建筑维护与居家帮手 · 澳大利亚悉尼"
+    footer:"可靠的建筑维护与居家帮手 · 澳大利亚悉尼",
+    managedBy:'本网站由 <a href="https://fredmeng.com" target="_blank" rel="noopener noreferrer">FM</a> 管理'
   }
 };
 function setLanguage(lang){
